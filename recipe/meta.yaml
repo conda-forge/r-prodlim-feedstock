@@ -3,7 +3,7 @@
 
 package:
   name: r-prodlim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1364a6f0f77cae22395e8158cca6117e2b4b662146701767c6b65837ecce916a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
